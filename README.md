@@ -1,6 +1,12 @@
 # Vitor Almeida Camillo
 
-Desenvolvedor Full-Stack com foco em Java e Spring Boot no back-end e React/Next.js no front-end. Trabalho como autônomo desde agosto de 2022 e busco uma oportunidade 100% remota no Brasil, CLT ou PJ, como Desenvolvedor Java, Back-end, Full-Stack ou Engenheiro de Software.
+**Português** · [English](README.en.md)
+
+Desenvolvedor Full-Stack com foco em Java e Spring Boot no back-end e React/Next.js no front-end. Trabalho como autônomo desde agosto de 2022, com projetos para clientes.
+
+## Links
+
+[Portfólio](https://portifolio.sihu.uk) · [LinkedIn](https://www.linkedin.com/in/vitor-almeida-camillo-0abb54147/) · [GitHub](https://github.com/vitorcamillo)
 
 ## Experiência
 
@@ -40,12 +46,6 @@ Desenvolvedor Full-Stack com foco em Java e Spring Boot no back-end e React/Next
 
 - Mais de 700 horas de cursos na Alura — [certificado completo](https://cursos.alura.com.br/user/vitaocamillo/fullCertificate/7090d2bbe0c77b0b18e62de4c8e1c1ab).
 
-## Links
-
-- [Portfólio](https://portifolio.sihu.uk)
-- [LinkedIn](https://www.linkedin.com/in/vitor-almeida-camillo-0abb54147/)
-- [GitHub](https://github.com/vitorcamillo)
-
 ## Disponibilidade
 
-Busco trabalho 100% remoto no Brasil, CLT ou PJ. Inglês básico.
+Busco oportunidade 100% remota no Brasil, CLT ou PJ, como Desenvolvedor Java, Back-end, Full-Stack ou Engenheiro de Software. Inglês básico.
