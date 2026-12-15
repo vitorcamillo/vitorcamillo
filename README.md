@@ -48,4 +48,4 @@ Desenvolvedor Full-Stack com foco em Java e Spring Boot no back-end e React/Next
 
 ## Disponibilidade
 
-Busco oportunidade 100% remota no Brasil, CLT ou PJ, como Desenvolvedor Java, Back-end, Full-Stack ou Engenheiro de Software. Inglês básico.
+Busco oportunidade 100% remota no Brasil, CLT ou PJ, como Desenvolvedor Java, Back-end, Full-Stack ou Engenheiro de Software. Inglês: leitura técnica avançada, conversação básica.

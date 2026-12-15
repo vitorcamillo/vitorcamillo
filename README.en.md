@@ -48,4 +48,4 @@ Full-Stack Developer focused on Java and Spring Boot on the back end and React/N
 
 ## Availability
 
-Seeking a 100% remote opportunity in Brazil, CLT or PJ, as a Java, Back-end, Full-Stack Developer or Software Engineer. Basic English.
+Seeking a 100% remote opportunity in Brazil, CLT or PJ, as a Java, Back-end, Full-Stack Developer or Software Engineer. English: advanced technical reading, basic conversation.
